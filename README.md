@@ -20,7 +20,7 @@ class Ishaan:
     off_desk = ["poker", "codeforces", "pokemon VGC", "calisthenics"]
 ```
 
-## 🏆 Highlights
+## Highlights
 
 <table>
 <tr><td><b>QTE Tokyo desk</b></td><td>Market making</td></tr>
@@ -31,13 +31,13 @@ class Ishaan:
 <tr><td><b>UKIEPC 2026</b></td><td>Best first-year team at Imperial</td></tr>
 </table>
 
-## ⚡ Featured builds
+## Featured builds
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📈 [Order Book & Matching Engine](https://github.com/ishaanlamkhade/simple-cpp-order-book)
+### [Order Book & Matching Engine](https://github.com/ishaanlamkhade/simple-cpp-order-book)
 Zero-dependency **C++17** price-time-priority matching engine. Limit / market / IOC / FOK / post-only at **5M+ msgs/sec** with **sub-µs p99 latency**. Differential-fuzzed against a reference book over **480K** random ops.
 
 `C++17` `CMake` `fuzz testing` `benchmarks`
@@ -45,7 +45,7 @@ Zero-dependency **C++17** price-time-priority matching engine. Limit / market / 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 [Autodiff Engine & Neural Net](https://github.com/ishaanlamkhade/autodiff-engine)
+### [Autodiff Engine & Neural Net](https://github.com/ishaanlamkhade/autodiff-engine)
 Reverse-mode **autodiff in <300 lines of pure Python**: per-op derivative closures + topological sort. Trained an MLP on **MNIST to 89%**, with a test suite validated by injecting deliberate bugs.
 
 `Python` `backprop` `deep learning`
@@ -55,7 +55,7 @@ Reverse-mode **autodiff in <300 lines of pure Python**: per-op derivative closur
 <tr>
 <td width="50%" valign="top">
 
-### 🐧 Voice-Controlled Desk Penguin
+### Voice-Controlled Desk Penguin
 **🏆 Imperial AI Hackathon winner.** A voice assistant that controls your computer on verbal approval and uses pose tracking to fix your posture, with speech recognition running on a **Raspberry Pi 5 inside a penguin plushie**.
 
 `Python` `Swift` `JS` `MediaPipe` `ElevenLabs`
@@ -63,7 +63,7 @@ Reverse-mode **autodiff in <300 lines of pure Python**: per-op derivative closur
 </td>
 <td width="50%" valign="top">
 
-### 💼 [Markowitz Portfolio Optimization](https://github.com/ishaanlamkhade/Markowitz-Portfolio-Optimization)
+### [Markowitz Portfolio Optimization](https://github.com/ishaanlamkhade/Markowitz-Portfolio-Optimization)
 Mean-variance optimization on real market data: solves for the **max-Sharpe portfolio** with SciPy SLSQP and traces the full efficient frontier.
 
 `Python` `SciPy` `yfinance` `portfolio theory`
@@ -73,7 +73,7 @@ Mean-variance optimization on real market data: solves for the **max-Sharpe port
 <tr>
 <td width="50%" valign="top">
 
-### 📊 [Multi-Factor Regression Model](https://github.com/ishaanlamkhade/Multi-Factor-Regression-Model)
+### [Multi-Factor Regression Model](https://github.com/ishaanlamkhade/Multi-Factor-Regression-Model)
 **Fama-French 5-factor + Momentum** regression that splits an asset's returns into factor betas and leftover alpha.
 
 `Python` `econometrics` `factor investing`
@@ -81,7 +81,7 @@ Mean-variance optimization on real market data: solves for the **max-Sharpe port
 </td>
 <td width="50%" valign="top">
 
-### 🎲 [Interactive GBM Visualizer](https://github.com/ishaanlamkhade/Interactive-Geometric-Brownian-Motion-Visualizer)
+### [Interactive GBM Visualizer](https://github.com/ishaanlamkhade/Interactive-Geometric-Brownian-Motion-Visualizer)
 **Geometric Brownian Motion** path simulator (Euler–Maruyama) with live sliders for drift, vol and Sharpe: the process under Black-Scholes, made tangible.
 
 `Python` `stochastic calculus` `ipywidgets`
@@ -92,7 +92,7 @@ Mean-variance optimization on real market data: solves for the **max-Sharpe port
 
 <sub>also: ⏱️ <a href="https://github.com/ishaanlamkhade/Zetamac-Score-Tracker">Zetamac Score Tracker</a>, an interactive dashboard for mental-math training</sub>
 
-## 🛠️ Toolkit
+## Toolkit
 
 <p>
 <img src="https://skillicons.dev/icons?i=cpp,python,haskell,kotlin,java,swift,js,latex&theme=dark" />
@@ -110,7 +110,7 @@ Mean-variance optimization on real market data: solves for the **max-Sharpe port
 <img src="https://img.shields.io/badge/SQL-0d1117?style=flat-square" />
 </p>
 
-## 📡 Activity
+## Activity
 
 <div align="center">
 
