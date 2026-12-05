@@ -26,6 +26,8 @@ class Ishaan:
 <tr><td><b>1st place desk</b></td><td>Market making across <b>108 US stocks &amp; ETFs</b> on a latency-constrained exchange · Guéant–Lehalle–Fernandez-Tapia inventory model</td></tr>
 <tr><td><b>Winner, Imperial AI Hackathon</b></td><td>Best AI Product track ($1,250, sponsored by Figma)</td></tr>
 <tr><td><b>1st / 400 teams</b></td><td>JetBrains Tech Quiz · 30+ European universities</td></tr>
+<tr><td><b>3rd, QRT × Imperial MathQ</b></td><td>Inter-university finalist → QRT Spring Insight</td></tr>
+<tr><td><b>IMO Training Camp</b></td><td>10th nationally, UAE Math Olympiad Qualifiers 2026</td></tr>
 <tr><td><b>UKIEPC 2026</b></td><td>Best first-year team at Imperial</td></tr>
 </table>
 
