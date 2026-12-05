@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=760&lines=hey%2C+i'm+ishaan+%F0%9F%91%8B;maths+%2B+CS+%40+Imperial+College+London;quant+trader+%C2%B7+market+making;low-latency+C%2B%2B+%C2%B7+ML+from+scratch" alt="typing header" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2800&pause=900&color=2EA043&center=true&vCenter=true&width=760&lines=hey%2C+i'm+ishaan+%F0%9F%91%8B;maths+%2B+CS+%40+Imperial+College+London;quant+trader+%C2%B7+market+making;low-latency+C%2B%2B+%C2%B7+ML+from+scratch" alt="typing header" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Imperial-Maths%20%26%20CS%20(JMC)-00ff9c?style=for-the-badge&labelColor=0d1117" />
-<a href="https://linkedin.com/in/ishaan-lamkhade"><img src="https://img.shields.io/badge/LinkedIn-connect-00ff9c?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
+<img src="https://img.shields.io/badge/Imperial-Maths%20%26%20CS%20(JMC)-238636?style=for-the-badge&labelColor=0d1117" />
+<a href="https://linkedin.com/in/ishaan-lamkhade"><img src="https://img.shields.io/badge/LinkedIn-connect-238636?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
 
 </div>
 
@@ -115,7 +115,7 @@ Mean-variance optimization on real market data: solves for the **max-Sharpe port
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ishaanlamkhade&theme=tokyonight&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" height="170" />
+<img src="https://streak-stats.demolab.com?user=ishaanlamkhade&theme=tokyonight&hide_border=true&background=0D1117&ring=2EA043&fire=2EA043&currStreakLabel=2EA043" height="170" />
 
 <br/>
 
