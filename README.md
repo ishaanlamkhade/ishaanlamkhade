@@ -22,15 +22,12 @@ class Ishaan:
 
 ## 🏆 Highlights
 
-| | |
-|---|---|
-| 📈 **1st place desk** | Market making across **108 US stocks & ETFs** on a latency-constrained exchange · Guéant–Lehalle–Fernandez-Tapia inventory model |
-| 🤖 **Winner, Imperial AI Hackathon** | Best AI Product track ($1,250, sponsored by Figma) |
-| 🥇 **1st / 400 teams** | JetBrains Tech Quiz · 30+ European universities |
-| 🥉 **3rd, QRT × Imperial MathQ** | Inter-university finalist → QRT Spring Insight |
-| 🧮 **IMO Training Camp** | 10th nationally, UAE Math Olympiad Qualifiers 2026 |
-| 🎯 **TMUA 8.9 / 9** | Top 1% |
-| 💻 **UKIEPC 2026** | Best first-year team at Imperial |
+<table>
+<tr><td>📈 <b>1st place desk</b></td><td>Market making across <b>108 US stocks &amp; ETFs</b> on a latency-constrained exchange · Guéant–Lehalle–Fernandez-Tapia inventory model</td></tr>
+<tr><td>🤖 <b>Winner, Imperial AI Hackathon</b></td><td>Best AI Product track ($1,250, sponsored by Figma)</td></tr>
+<tr><td>🥇 <b>1st / 400 teams</b></td><td>JetBrains Tech Quiz · 30+ European universities</td></tr>
+<tr><td>💻 <b>UKIEPC 2026</b></td><td>Best first-year team at Imperial</td></tr>
+</table>
 
 ## ⚡ Featured builds
 
