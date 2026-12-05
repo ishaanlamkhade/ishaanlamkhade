@@ -23,7 +23,7 @@ class Ishaan:
 ## 🏆 Highlights
 
 <table>
-<tr><td><b>1st place, QTE Tokyo desk</b></td><td>Market making · Guéant–Lehalle–Fernandez-Tapia inventory model</td></tr>
+<tr><td><b>QTE Tokyo desk</b></td><td>Market making · Guéant–Lehalle–Fernandez-Tapia inventory model</td></tr>
 <tr><td><b>Winner, Imperial AI Hackathon</b></td><td>Best AI Product track ($1,250, sponsored by Figma)</td></tr>
 <tr><td><b>1st / 400 teams</b></td><td>JetBrains Tech Quiz · 30+ European universities</td></tr>
 <tr><td><b>3rd, QRT × Imperial MathQ</b></td><td>Inter-university finalist → QRT Spring Insight</td></tr>
