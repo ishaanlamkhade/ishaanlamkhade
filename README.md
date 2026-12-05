@@ -5,7 +5,6 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Imperial-Maths%20%26%20CS%20(JMC)-00ff9c?style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/QRT-Spring%20Insight%20'27-00ff9c?style=for-the-badge&labelColor=0d1117" />
 <a href="https://linkedin.com/in/ishaan-lamkhade"><img src="https://img.shields.io/badge/LinkedIn-connect-00ff9c?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
 
 </div>
