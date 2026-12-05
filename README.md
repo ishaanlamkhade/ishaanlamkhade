@@ -5,7 +5,6 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Imperial-Maths%20%26%20CS%20(JMC)-00ff9c?style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/QRT-Spring%20Insight%20'27-00ff9c?style=for-the-badge&labelColor=0d1117" />
 <a href="https://linkedin.com/in/ishaan-lamkhade"><img src="https://img.shields.io/badge/LinkedIn-connect-00ff9c?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
 
 </div>
@@ -15,8 +14,7 @@
 ```python
 class Ishaan:
     studying = "BEng Mathematics & Computer Science @ Imperial"
-    desk     = "Quant Trader/Researcher, Market Making @ Queen's Tower Exchange"
-    next_up  = "Spring Insight @ Qube Research & Technologies (Mar '27)"
+    trading  = "automated market making · optimal inventory models"
     focus    = ["market microstructure", "low-latency C++", "ML from scratch"]
     off_desk = ["poker", "codeforces", "pokemon VGC", "calisthenics"]
 ```
@@ -26,9 +24,9 @@ class Ishaan:
 | | |
 |---|---|
 | 📈 **1st place desk** | Market making across **108 US stocks & ETFs** on a latency-constrained exchange · Guéant–Lehalle–Fernandez-Tapia inventory model |
-| 🤖 **Winner, Imperial AI Hackathon** | Best AI Product track ($1,250, sponsored by Figma) |
+| 🤖 **Winner, Imperial AI Hackathon** | Best AI Product track ($1,250 prize) |
 | 🥇 **1st / 400 teams** | JetBrains Tech Quiz · 30+ European universities |
-| 🥉 **3rd, QRT × Imperial MathQ** | Inter-university finalist → QRT Spring Insight |
+| 🥉 **3rd, Imperial MathQ** | 3rd of 35 teams · inter-university finalist |
 | 🧮 **IMO Training Camp** | 10th nationally, UAE Math Olympiad Qualifiers 2026 |
 | 🎯 **TMUA 8.9 / 9** | Top 1% |
 | 💻 **UKIEPC 2026** | Best first-year team at Imperial |
