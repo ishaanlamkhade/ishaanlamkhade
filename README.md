@@ -5,7 +5,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Imperial-Maths%20%26%20CS%20(JMC)-238636?style=for-the-badge&labelColor=0d1117" />
-<a href="https://linkedin.com/in/ishaan-lamkhade"><img src="https://img.shields.io/badge/LinkedIn-connect-238636?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
+<a href="https://www.linkedin.com/in/ishaan-lamkhade-684808355"><img src="https://img.shields.io/badge/LinkedIn-connect-238636?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" /></a>
 
 </div>
 
